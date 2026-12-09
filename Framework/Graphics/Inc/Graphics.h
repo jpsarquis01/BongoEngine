@@ -25,6 +25,7 @@
 #include "Transform.h"
 #include "Material.h"
 #include "PostProcessingEffect.h"
+#include "ImpactFrameEffect.h"
 #include "DirectionalLight.h"
 #include "StandardEffect.h"
 #include "ShadowEffect.h"
