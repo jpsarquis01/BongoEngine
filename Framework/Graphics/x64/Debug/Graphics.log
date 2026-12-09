@@ -2,10 +2,15 @@
 C:\LaSalle 2Year\6th Tri\3D GraphicsProgramming\BongoEngine\Framework\Math\Inc\Constants.h(5,27): warning C4305: 'initializing': truncation from 'double' to 'const float'
   (compiling source file 'Src/Precompiled.cpp')
   
+  BillboardEffect.cpp
   BlendState.cpp
   Camera.cpp
   ConstantBuffer.cpp
   DebugUI.cpp
+  GaussianBlur.cpp
+C:\LaSalle 2Year\6th Tri\3D GraphicsProgramming\BongoEngine\Framework\Graphics\Src\GaussianBlur.cpp(70,25): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/Src/GaussianBlur.cpp')
+  
   GraphicsSystem.cpp
 C:\LaSalle 2Year\6th Tri\3D GraphicsProgramming\BongoEngine\Framework\Graphics\Src\GraphicsSystem.cpp(118,109): warning C4244: 'argument': conversion from 'float' to 'UINT8', possible loss of data
   (compiling source file '/Src/GraphicsSystem.cpp')
@@ -72,10 +77,10 @@ C:\LaSalle 2Year\6th Tri\3D GraphicsProgramming\BongoEngine\Framework\Graphics\S
 C:\LaSalle 2Year\6th Tri\3D GraphicsProgramming\BongoEngine\Framework\Graphics\Src\Terrain.cpp(67,50): warning C4018: '>=': signed/unsigned mismatch
   (compiling source file '/Src/Terrain.cpp')
   
-  TerrainEffect.cpp
-  Texture.cpp
   Generating Code...
   Compiling...
+  TerrainEffect.cpp
+  Texture.cpp
   TextureManager.cpp
   VertexShader.cpp
 C:\LaSalle 2Year\6th Tri\3D GraphicsProgramming\BongoEngine\Framework\Graphics\Src\VertexShader.cpp(69,3): warning C4778: 'snprintf' : unterminated format string '%\n'

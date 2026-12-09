@@ -3,6 +3,8 @@
 #include "Camera.h"
 #include "Common.h"
 #include "BlendState.h"
+#include "BillboardEffect.h"
+#include "GaussianBlur.h"
 #include "Color.h"	
 #include "GraphicsSystem.h"
 #include "MeshBuffer.h"

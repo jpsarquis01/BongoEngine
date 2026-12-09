@@ -91,6 +91,8 @@
     <ClInclude Include="Inc\ShadowEffect.h" />
     <ClInclude Include="Inc\Terrain.h" />
     <ClInclude Include="Inc\TerrainEffect.h" />
+    <ClInclude Include="Inc\GaussianBlur.h" />
+    <ClInclude Include="Inc\BillboardEffect.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Src\Precompiled.cpp">
@@ -148,5 +150,7 @@
     <ClCompile Include="Src\ShadowEffect.cpp" />
     <ClCompile Include="Src\Terrain.cpp" />
     <ClCompile Include="Src\TerrainEffect.cpp" />
+    <ClCompile Include="Src\GaussianBlur.cpp" />
+    <ClCompile Include="Src\BillboardEffect.cpp" />
   </ItemGroup>
 </Project>

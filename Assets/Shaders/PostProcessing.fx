@@ -78,8 +78,9 @@ float4 PS(VS_OUTPUT input) : SV_Target
     {
         float4 color0 = textureMap0.Sample(textureSampler, input.texCoord);
         float4 color1 = textureMap1.Sample(textureSampler, input.texCoord);
-        color1.a *= param0;
-        finalColor = (color0 * (1.0f - color1.a) + (color1 * color1.a));
+        //color1.a *= param0;
+        //finalColor = (color0 * (1.0f - color1.a) + (color1 * color1.a));
+        finalColor = (color0 + color1) * 0.5f; // average, used for bloom in 06
     }
     else if (mode == 6) // motion blur (radial, toward screen center)
     {

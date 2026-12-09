@@ -1,6 +1,6 @@
 ﻿  main.cpp
 C:\LaSalle 2Year\6th Tri\3D GraphicsProgramming\BongoEngine\Framework\Math\Inc\Constants.h(5,27): warning C4305: 'initializing': truncation from 'double' to 'const float'
-  (compiling source file 'main.cpp')
+  (compiling source file '../../Tools/ModelImporter/main.cpp')
   
 C:\LaSalle 2Year\6th Tri\3D GraphicsProgramming\BongoEngine\Tools\ModelImporter\main.cpp(35,21): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
 C:\LaSalle 2Year\6th Tri\3D GraphicsProgramming\BongoEngine\Tools\ModelImporter\main.cpp(116,4): warning C4018: '<': signed/unsigned mismatch

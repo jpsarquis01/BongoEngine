@@ -6,7 +6,7 @@
 using namespace BongoEngine;
 using namespace BongoEngine::Graphics;
 
-void PixelShader::Initialize(const std::filesystem::path& shaderPath)
+void PixelShader::Initialize(const std::filesystem::path& shaderPath, const char* entryPoint)
 {
 	auto device = GraphicsSystem::Get()->GetDevice();
 
@@ -18,7 +18,7 @@ void PixelShader::Initialize(const std::filesystem::path& shaderPath)
 		shaderPath.c_str(),
 		nullptr,
 		D3D_COMPILE_STANDARD_FILE_INCLUDE,
-		"PS", "ps_5_0",
+		entryPoint, "ps_5_0",
 		shaderFlags, 0,
 		&shaderBlob,
 		&errorBlob);
