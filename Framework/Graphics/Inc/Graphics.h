@@ -31,5 +31,7 @@
 #include "DirectionalLight.h"
 #include "StandardEffect.h"
 #include "ShadowEffect.h"
+#include "DepthEffect.h"
+#include "WaterEffect.h"
 #include "Terrain.h"
 #include "TerrainEffect.h"

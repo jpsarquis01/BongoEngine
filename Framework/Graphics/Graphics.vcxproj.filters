@@ -87,6 +87,12 @@
     </ClInclude>
     <ClInclude Include="Inc\ModelManager.h" />
     <ClInclude Include="Inc\PostProcessingEffect.h" />
+    <ClInclude Include="Inc\DepthEffect.h">
+      <Filter>Inc</Filter>
+    </ClInclude>
+    <ClInclude Include="Inc\WaterEffect.h">
+      <Filter>Inc</Filter>
+    </ClInclude>
     <ClInclude Include="Inc\ImpactFrameEffect.h">
       <Filter>Inc</Filter>
     </ClInclude>
@@ -149,6 +155,12 @@
     </ClCompile>
     <ClCompile Include="Src\ModelManager.cpp" />
     <ClCompile Include="Src\PostProcessingEffect.cpp" />
+    <ClCompile Include="Src\DepthEffect.cpp">
+      <Filter>Src</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\WaterEffect.cpp">
+      <Filter>Src</Filter>
+    </ClCompile>
     <ClCompile Include="Src\ImpactFrameEffect.cpp">
       <Filter>Src</Filter>
     </ClCompile>
