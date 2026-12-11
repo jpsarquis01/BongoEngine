@@ -35,6 +35,7 @@ C:\LaSalle 2Year\6th Tri\3D GraphicsProgramming\BongoEngine\Framework\Graphics\S
 C:\LaSalle 2Year\6th Tri\3D GraphicsProgramming\BongoEngine\Framework\Graphics\Src\PixelShader.cpp(27,3): warning C4778: 'snprintf' : unterminated format string '%\n'
   (compiling source file '/Src/PixelShader.cpp')
   
+  ImpactFrameEffect.cpp
 C:\LaSalle 2Year\6th Tri\3D GraphicsProgramming\BongoEngine\Framework\Graphics\Src\PixelShader.cpp(27,3): warning C4474: 'snprintf' : too many arguments passed for format string
   (compiling source file '/Src/PixelShader.cpp')
       C:\LaSalle 2Year\6th Tri\3D GraphicsProgramming\BongoEngine\Framework\Graphics\Src\PixelShader.cpp(27,3):
@@ -70,6 +71,8 @@ C:\LaSalle 2Year\6th Tri\3D GraphicsProgramming\BongoEngine\Framework\Graphics\S
   ShadowEffect.cpp
   SimpleDraw.cpp
   StandardEffect.cpp
+  Generating Code...
+  Compiling...
   Terrain.cpp
 C:\LaSalle 2Year\6th Tri\3D GraphicsProgramming\BongoEngine\Framework\Graphics\Src\Terrain.cpp(67,30): warning C4018: '>=': signed/unsigned mismatch
   (compiling source file '/Src/Terrain.cpp')
@@ -77,8 +80,6 @@ C:\LaSalle 2Year\6th Tri\3D GraphicsProgramming\BongoEngine\Framework\Graphics\S
 C:\LaSalle 2Year\6th Tri\3D GraphicsProgramming\BongoEngine\Framework\Graphics\Src\Terrain.cpp(67,50): warning C4018: '>=': signed/unsigned mismatch
   (compiling source file '/Src/Terrain.cpp')
   
-  Generating Code...
-  Compiling...
   TerrainEffect.cpp
   Texture.cpp
   TextureManager.cpp
