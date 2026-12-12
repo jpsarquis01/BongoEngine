@@ -89,6 +89,7 @@ struct VS_OUTPUT
     float4 clipPosition : TEXCOORD4;    // to find this pixel on the screen textures
     float viewDepth : TEXCOORD5;        // water's distance from the camera
     float waveHeight : TEXCOORD6;       // how high the waves pushed this point
+    float rippleHeight : TEXCOORD7;     // how high the ripples pushed this point
 };
 
 // ---------------------------------------------------------------- helpers
@@ -205,14 +206,16 @@ VS_OUTPUT VS(VS_INPUT input)
         }
     }
 
+    float rippleHeight = 0.0f;
     [unroll]
     for (int j = 0; j < MaxObjects; ++j)
     {
         if (j < objectCount)
         {
-            worldPosition.y += Ripple(objects[j], gridPoint, tangent, binormal);
+            rippleHeight += Ripple(objects[j], gridPoint, tangent, binormal);
         }
     }
+    worldPosition.y += rippleHeight;
 
     float3 normal = normalize(cross(binormal, tangent));
 
@@ -225,6 +228,7 @@ VS_OUTPUT VS(VS_INPUT input)
     output.clipPosition = output.position;
     output.viewDepth = mul(float4(worldPosition, 1.0f), view).z;
     output.waveHeight = worldPosition.y - gridPoint.y;
+    output.rippleHeight = rippleHeight;
     return output;
 }
 
@@ -288,7 +292,9 @@ float4 PS(VS_OUTPUT input) : SV_Target
     float contactFoam = 1.0f - saturate((sceneDepthStraight - input.viewDepth) / foamDepth);
     // crest: high wave tops
     float crestFoam = saturate((input.waveHeight - crestFoamHeight) * 10.0f);
-    float foamTarget = saturate(contactFoam + crestFoam) * foamAmount;
+    // ripple rings: the tops of each ring get a thin line of foam so the rings are easy to see
+    float rippleFoam = saturate((input.rippleHeight / max(rippleStrength, 0.0001f) - 0.6f) * 2.5f);
+    float foamTarget = saturate(contactFoam + crestFoam + rippleFoam) * foamAmount;
     // noise breaks it into bubbly patches: more foam = lower cutoff
     float noise = Fbm(input.worldPosition.xz * foamNoiseScale + float2(time * 0.3f, time * 0.2f));
     float foam = smoothstep(1.0f - foamTarget - 0.05f, 1.0f - foamTarget + 0.05f, noise) * step(0.01f, foamTarget);
