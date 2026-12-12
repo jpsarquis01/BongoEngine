@@ -38,6 +38,7 @@ void DepthEffect::Begin()
 	mVertexShader.Bind();
 	mPixelShader.Bind();
 	mTransformBuffer.BindVS(0);
+	mTransformBuffer.BindPS(0);	// the PS needs maxDepth too
 
 	// cleared to white = "very far away" where nothing is drawn
 	mDepthMapRenderTarget.BeginRender(Colors::White);
