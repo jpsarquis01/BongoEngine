@@ -77,7 +77,7 @@ namespace BongoEngine::Graphics
 			int viewMode = 0;
 
 			float normalMapScale = 0.25f;
-			float normalMapStrength = 0.5f;
+			float normalMapStrength = 0.3f;
 			float normalScrollSpeed = 0.05f;
 			float shininess = 80.0f;
 
@@ -87,12 +87,12 @@ namespace BongoEngine::Graphics
 			float maxDepth = 50.0f;
 
 			float foamDepth = 0.15f;
-			float crestFoamHeight = 0.12f;
+			float crestFoamHeight = 0.16f;
 			float foamNoiseScale = 4.0f;
 			float foamAmount = 1.0f;
 
-			float rippleStrength = 0.02f;
-			float rippleFrequency = 12.0f;
+			float rippleStrength = 0.035f;
+			float rippleFrequency = 8.0f;
 			float rippleSpeed = 4.0f;
 			float rippleFadeDistance = 1.5f;
 		};

@@ -157,6 +157,8 @@
     <ClInclude Include="Inc\ImpactFrameEffect.h" />
     <ClInclude Include="Inc\DepthEffect.h" />
     <ClInclude Include="Inc\WaterEffect.h" />
+    <ClInclude Include="Inc\LavaEffect.h" />
+    <ClInclude Include="Inc\HeatHazeEffect.h" />
     <ClInclude Include="Inc\PostProcessingEffect.h" />
     <ClInclude Include="Inc\RenderObject.h" />
     <ClInclude Include="Inc\RenderTarget.h" />
@@ -189,6 +191,8 @@
     <ClCompile Include="Src\ImpactFrameEffect.cpp" />
     <ClCompile Include="Src\DepthEffect.cpp" />
     <ClCompile Include="Src\WaterEffect.cpp" />
+    <ClCompile Include="Src\LavaEffect.cpp" />
+    <ClCompile Include="Src\HeatHazeEffect.cpp" />
     <ClCompile Include="Src\PostProcessingEffect.cpp" />
     <ClCompile Include="Src\Precompiled.cpp">
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>

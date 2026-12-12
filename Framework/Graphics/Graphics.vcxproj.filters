@@ -93,6 +93,12 @@
     <ClInclude Include="Inc\WaterEffect.h">
       <Filter>Inc</Filter>
     </ClInclude>
+    <ClInclude Include="Inc\LavaEffect.h">
+      <Filter>Inc</Filter>
+    </ClInclude>
+    <ClInclude Include="Inc\HeatHazeEffect.h">
+      <Filter>Inc</Filter>
+    </ClInclude>
     <ClInclude Include="Inc\ImpactFrameEffect.h">
       <Filter>Inc</Filter>
     </ClInclude>
@@ -159,6 +165,12 @@
       <Filter>Src</Filter>
     </ClCompile>
     <ClCompile Include="Src\WaterEffect.cpp">
+      <Filter>Src</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\LavaEffect.cpp">
+      <Filter>Src</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\HeatHazeEffect.cpp">
       <Filter>Src</Filter>
     </ClCompile>
     <ClCompile Include="Src\ImpactFrameEffect.cpp">

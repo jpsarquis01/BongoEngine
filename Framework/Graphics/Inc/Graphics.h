@@ -33,5 +33,7 @@
 #include "ShadowEffect.h"
 #include "DepthEffect.h"
 #include "WaterEffect.h"
+#include "LavaEffect.h"
+#include "HeatHazeEffect.h"
 #include "Terrain.h"
 #include "TerrainEffect.h"
